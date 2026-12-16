@@ -15,23 +15,7 @@ Each row reports the final task state, reconstructed text and number of requests
 
 ## Delivery and recovery
 
-```mermaid
-flowchart TD
-    A[Read agent card] --> B{Streaming enabled?}
-    B -->|Yes| C[Read SSE frames]
-    B -->|No| D[Send message and poll task]
-    C --> E{Result state}
-    D --> E
-    E -->|Interrupted connection| F[Get current task]
-    F -->|Still active| G[Subscribe and replace snapshot]
-    G --> C
-    F -->|Paused or terminal| E
-    E -->|Input or authorization needed| H[Resume with original identifiers]
-    H --> B
-    E -->|Message or terminal task| I[Stop]
-    E -->|Polling still active| J[Get next task snapshot]
-    J --> E
-```
+![The client chooses streaming or polling and can recover an interrupted stream, resume a paused task or stop on completion.](docs/architecture.svg)
 
 The client selects the first compatible HTTP+JSON interface and sends `A2A-Version: 1.0` on task requests. A status update must match both task and context. An artifact update replaces previous parts by default. An explicit append adds parts to the matching open artifact. A final chunk closes that artifact while other work can continue.
 

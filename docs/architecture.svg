@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title description">
+  <title id="title">The client chooses streaming or polling and can recover an interrupted stream, resume a paused task or stop on completion.</title>
+  <desc id="description">Read the agent card to choose server-sent events or polling. After a stream interruption, fetch the current state and subscribe again if the task is active. Resume after input or authorization using the same identifiers. Stop on a final message or terminal task state.</desc>
+  <defs>
+    <style>
+      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
+      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
+      .neutral {color:var(--line)} .ink {color:var(--end)}
+      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
+      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+      .return {stroke-dasharray:7 7}
+      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
+      .well {fill:currentColor;fill-opacity:.1}
+      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
+      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
+      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
+      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
+      @media (prefers-color-scheme:dark) {
+        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
+        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
+      }
+    </style>
+    <g id="doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="wave" class="glyph"><path d="M4 21v6m7-15v24m7-32v40m7-28v16m7-23v30m7-23v16m6-11v6" stroke-width="4"/></g>
+    <g id="clock" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M24 11v14l9 6"/></g>
+    <g id="eye" class="glyph"><path d="M2 24Q24-8 46 24 24 56 2 24Z"/><circle cx="24" cy="24" r="8"/></g>
+    <g id="loop" class="glyph"><path d="M5 20a19 19 0 0 1 35-7l2 4m0-12v12H30m13 11a19 19 0 0 1-35 7l-2-4m0 12V31h12"/></g>
+    <g id="key" class="glyph"><circle cx="15" cy="17" r="11"/><path d="m23 25 19 19m-7-7 6-6m-1 11 5-5M12 14l2-2"/></g>
+    <g id="check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+  </defs>
+  <rect class="page outline" x="1" y="1" width="958" height="628" rx="24"/>
+  <g class="green"><path d="M480 115V124q0 10 -10 10H278q-10 0 -10 10V149" class="line"/><path d="M262 145h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M480 115V124q0 10 10 10H682q10 0 10 10V149" class="line"/><path d="M686 145h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M268 271V280q0 10 10 10H470q10 0 10 10V305" class="line"/><path d="M474 301h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M692 271V280q0 10 -10 10H490q-10 0 -10 10V305" class="line"/><path d="M474 301h12l-6 10Z" fill="currentColor"/></g>
+  <g class="amber"><path d="M480 383V392q0 10 -10 10H214q-10 0 -10 10V417" class="line"/><path d="M198 413h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M480 383V417" class="line"/><path d="M474 413h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M480 383V392q0 10 10 10H746q10 0 10 10V417" class="line"/><path d="M750 413h12l-6 10Z" fill="currentColor"/></g>
+  <g class="blue"><path d="M73 515H48q-15 0 -15 -15V229q0 -15 15 -15H62" class="line return"/><path d="M58 208v12l11 -6Z" fill="currentColor"/><g transform="translate(33 364.5) rotate(-90)"><rect class="page" x="-61.8" y="-14" width="123.6" height="28" rx="10"/><text x="0" y="6" class="tag" font-size="17" >Resubscribe</text></g></g>
+  <g class="ink"><rect class="box" x="162" y="26" width="636" height="88" rx="34"/><circle class="well" cx="208" cy="70" r="27"/><use xlink:href="#doc" transform="translate(191 53) scale(0.71)"/><text x="511" y="66" class="main" font-size="25" >Read the agent card</text><text x="511" y="92" class="body" font-size="19" >Check which transport the agent supports.</text></g>
+  <g class="green"><rect class="box" x="72" y="158" width="392" height="112" rx="16"/><circle class="well" cx="118" cy="214" r="27"/><use xlink:href="#wave" transform="translate(101 197) scale(0.71)"/><text x="299" y="210" class="title" font-size="23" >Streaming enabled</text><text x="299" y="236" class="body" font-size="19" >Read server-sent events.</text></g>
+  <g class="blue"><rect class="box" x="496" y="158" width="392" height="112" rx="16"/><circle class="well" cx="542" cy="214" r="27"/><use xlink:href="#clock" transform="translate(525 197) scale(0.71)"/><text x="723" y="198" class="title" font-size="23" >Polling mode</text><text x="723" y="224" class="body" font-size="19" >Send the message and request</text><text x="723" y="248" class="body" font-size="19" >task snapshots while active.</text></g>
+  <g class="violet"><rect class="box" x="128" y="314" width="704" height="68" rx="16"/><circle class="well" cx="174" cy="348" r="27"/><use xlink:href="#eye" transform="translate(157 331) scale(0.71)"/><text x="511" y="356" class="title" font-size="23" >Inspect the current message or task state</text></g>
+  <g class="amber"><rect class="box" x="75" y="426" width="258" height="178" rx="16"/><use xlink:href="#loop" transform="translate(186 440) scale(0.75)"/><text x="204" y="507" class="mini" font-size="21" >Stream interrupted</text><text x="204" y="533" class="body" font-size="17.7" >Fetch current state. If active,</text><text x="204" y="557" class="body" font-size="19" >replace the snapshot and</text><text x="204" y="581" class="body" font-size="19" >subscribe again.</text></g>
+  <g class="blue"><rect class="box" x="351" y="426" width="258" height="178" rx="16"/><use xlink:href="#key" transform="translate(462 440) scale(0.75)"/><text x="480" y="507" class="mini" font-size="21" >Input required</text><text x="480" y="533" class="body" font-size="19" >Resume with the original</text><text x="480" y="557" class="body" font-size="19" >task identifiers after input</text><text x="480" y="581" class="body" font-size="19" >or authorization.</text></g>
+  <g class="green"><rect class="box" x="627" y="426" width="258" height="178" rx="16"/><use xlink:href="#check" transform="translate(738 440) scale(0.75)"/><text x="756" y="507" class="mini" font-size="21" >Finished</text><text x="756" y="533" class="body" font-size="19" >Stop for a message or</text><text x="756" y="557" class="body" font-size="19" >a terminal task state.</text></g>
+</svg>
